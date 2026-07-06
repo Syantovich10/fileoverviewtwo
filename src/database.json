@@ -1,0 +1,46 @@
+{
+	"root": {
+		"movies": {
+			"type": "folder",
+			"children": {
+				"Avengers": {
+					"type": "folder",
+					"children": {
+						"Infinity War": { "type": "file" },
+						"Endgame": { "type": "file" }
+					}
+				},
+				"Spider-Man": {
+					"type": "folder",
+					"children": {
+						"Homecoming": { "type": "file" },
+						"No Way Home": { "type": "file" }
+					}
+				},
+				"Iron Man": { "type": "file" },
+				"Doctor Strange": { "type": "file" }
+			}
+		},
+		"films": {
+			"type": "folder",
+			"children": {
+				"Avengers": {
+					"type": "folder",
+					"children": {
+						"Infinity War": { "type": "file" },
+						"Endgame": { "type": "file" }
+					}
+				},
+				"Spider-Man": {
+					"type": "folder",
+					"children": {
+						"Homecoming": { "type": "file" },
+						"No Way Home": { "type": "file" }
+					}
+				},
+				"Iron Man": { "type": "file" },
+				"Doctor Strange": { "type": "file" }
+			}
+		}
+	}
+}
